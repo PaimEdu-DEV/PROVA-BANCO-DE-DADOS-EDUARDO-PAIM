@@ -1,0 +1,193 @@
+PROVA SQL EDUARDO
+
+PARTE 1 – CONCEITOS
+
+--------------------------------------------------
+
+
+
+1. O que é um Banco de Dados?
+
+Um banco de dados é um conjunto organizado de informações armazenadas de forma estruturada permitindo fácil acesso, gerenciamento e atualização.
+
+__________________________________________________
+
+__________________________________________________
+
+
+
+2. Qual a diferença entre dado e informação?
+
+Dado é um valor bruto sem contexto, como por exemplo 18, já a informação é um dado com contexto e traz a informação, como por exemplo: Eduardo tem 18 anos.
+
+__________________________________________________
+
+__________________________________________________
+
+
+
+3. O que é um SGBD? Cite um exemplo.
+
+
+SGBD (Sistema de Gerenciamento de Banco de Dados) é um software que permite criar e gerenciar bancos de dados.
+Exemplo: SQL Server, e Oracle
+__________________________________________________
+
+__________________________________________________
+
+
+
+4. Explique o que é uma chave primária (PRIMARY KEY).
+
+É um campo que identifica de forma única cada registro em uma tabela. Não pode ter valores repetidos nem nulos.
+
+__________________________________________________
+
+__________________________________________________
+
+
+
+--------------------------------------------------
+
+PARTE 2 – MODELAGEM
+
+--------------------------------------------------
+
+
+
+Cenário:
+
+Uma escola precisa armazenar informações de alunos e cursos.
+
+Um aluno pode estar matriculado em vários cursos, e um curso pode ter vários
+alunos.
+
+
+
+5. Identifique:
+
+
+
+a) Entidades: ____________Alunos e cursos_____________________
+
+
+
+b) Tipo de relacionamento: ________Muito pra muito______________
+
+
+
+c) Nome da tabela intermediária: _______Aluno_Curso_________
+
+
+
+--------------------------------------------------
+
+PARTE 3 – SQL BÁSICO (3,0 pontos)
+
+--------------------------------------------------
+
+
+
+Tabela:
+
+
+
+Alunos
+
+--------------------------------
+
+id (INT)
+
+nome (VARCHAR)
+
+idade (INT)
+
+cidade (VARCHAR)
+
+
+
+6. Escreva o comando SQL para criar essa tabela:
+
+
+
+
+
+
+
+
+
+7. Insira um aluno chamado "Carlos", 18 anos, da cidade "Caxias
+do Sul":
+
+
+
+
+
+
+
+
+
+8. Liste todos os alunos cadastrados:
+
+
+
+
+
+
+
+
+
+9. Liste apenas os alunos com idade maior que 18:
+
+
+
+
+
+
+
+
+
+--------------------------------------------------
+
+PARTE 4 – CONSULTAS
+
+--------------------------------------------------
+
+
+
+Tabelas:
+
+
+
+Clientes (id, nome)
+
+Pedidos (id, id_cliente, valor)
+
+
+
+10. Faça um SELECT com JOIN para listar o nome do cliente e o valor do pedido:
+
+
+
+
+11. Qual a diferença entre INNER JOIN e LEFT JOIN?
+
+
+* INNER JOIN: retorna apenas registros que têm correspondência nas duas tabelas.
+
+* LEFT JOIN: retorna todos os registros da tabela da esquerda, mesmo sem correspondência na tabela da direita.
+
+
+--------------------------------------------------
+
+PARTE 5 – DESAFIO
+
+--------------------------------------------------
+
+
+
+12. Escreva um comando SQL para:
+
+
+
+Atualizar a cidade do aluno "Carlos" para "Porto Alegre":
